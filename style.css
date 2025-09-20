@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  body {
+    background: linear-gradient(135deg, #66656579, #ffffff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .quiz {
+    background-color: rgba(175, 105, 88, 0.774);
+    padding: 30px 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(185, 181, 181, 0.1);
+    width: 80%;
+    max-width: 450px;
+    text-align: center;
+  }
+  h1 {
+    color: #c52020;
+    margin-bottom: 20px;
+  }
+  .question-text {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #5e3d3d;
+  }
+  .options {
+    text-align: left;
+    margin-bottom: 25px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #790404;
+  }
+  .options div {
+    padding: 10px;
+    background-color: #f3f3f3;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+  }
+  .options div:hover {
+    background-color: #ddd;
+  }
+  .options .active {
+    background-color: #000;
+    color: white;
+    border: 2px solid #fff;
+  }
+  .next-btn, .finish-btn, .restart-btn {
+    padding: 10px 25px;
+    font-size: 20px;
+    background-color: gray;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin: 10px auto;
+    font-weight: bold;
+    display: block;
+  }
+  .next-btn:hover, .finish-btn:hover, .restart-btn:hover {
+    background-color: #464747;
+  }
+  .result-container {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    color: #790404;
+    text-align: center;
+  }
